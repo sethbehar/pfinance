@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+/* Theme tokens (shadcn-style) + chart roles from the validated data-viz palette. */
+:root {
+  --background: #fafafa;
+  --foreground: #191919;
+  --card: #ffffff;
+  --muted: #f2f2f2;
+  --muted-foreground: #666666;
+  --border: #e4e4e4;
+  --primary: #1b64be;
+  --primary-foreground: #ffffff;
+  --surface-1: #ffffff;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --grid: #ececec;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --series-4: #f2a600;
+  --series-muted: #b9b9b9;
+  --good: #0a7a1c;
+  --critical: #c42f30;
+  --warning-bg: #fff6dd;
+  --div-neg: #dc3c3d;
+  --div-mid: #efefef;
+  --div-pos: #257de0;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121212;
+    --foreground: #efefef;
+    --card: #191919;
+    --muted: #232323;
+    --muted-foreground: #9c9c9c;
+    --border: #2e2e2e;
+    --primary: #338ced;
+    --primary-foreground: #0b0b0b;
+    --surface-1: #191919;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --grid: #2a2a2a;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --series-4: #d28e05;
+    --series-muted: #5a5a5a;
+    --good: #0aac23;
+    --critical: #eb6263;
+    --warning-bg: #2d2611;
+    --div-neg: #eb6263;
+    --div-mid: #383838;
+    --div-pos: #338ced;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-good: var(--good);
+  --color-critical: var(--critical);
+  --color-warning-bg: var(--warning-bg);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-feature-settings: "tnum";
+}
+.num { font-variant-numeric: tabular-nums; }

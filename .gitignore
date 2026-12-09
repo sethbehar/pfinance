@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+# secrets: never commit any env file except the example
+.env*
+!.env.example
+.DS_Store
+
+# Real brokerage exports: keep them local, never commit
+samples/*.csv
+# tests that read your real exports in samples/ (never committed)
+tests/local/
